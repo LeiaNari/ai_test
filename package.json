@@ -1,0 +1,24 @@
+{
+  "name": "ai_test",
+  "version": "1.0.0",
+  "description": "11",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeiaNari/ai_test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LeiaNari/ai_test/issues"
+  },
+  "homepage": "https://github.com/LeiaNari/ai_test#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "typescript": "^5.9.3"
+  }
+}
